@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>登录 · 云核 ERP 业财一体化平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="auth">
+    <main class="access">
+      <section class="art">
+        <svg viewBox="0 0 720 500" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+          <defs>
+            <linearGradient id="ice" x2=".2" y2="1">
+              <stop stop-color="#87eaff" />
+              <stop offset="1" stop-color="#0078ff" stop-opacity="0.3" />
+            </linearGradient>
+            <linearGradient id="window" x2=".2" y2="1">
+              <stop stop-color="#318ed9" />
+              <stop offset="1" stop-color="#052954" stop-opacity="1" />
+            </linearGradient>
+            <linearGradient id="tile" x2=".2" y2="1">
+              <stop stop-color="#61c9ff" />
+              <stop offset="1" stop-color="#104d99" stop-opacity="0.6" />
+            </linearGradient>
+            <radialGradient id="halo">
+              <stop stop-color="#14aaff" stop-opacity=".6" />
+              <stop offset="1" stop-color="#14aaff" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse cx="360" cy="278" rx="360" ry="210" fill="url(#halo)" />
+          <g stroke="#4eaaf5" opacity=".32">
+            <path d="M-50 -255l820 410M770 -255l-820 410" />
+            <path d="M-50 -223l820 410M770 -223l-820 410" />
+            <path d="M-50 -191l820 410M770 -191l-820 410" />
+            <path d="M-50 -159l820 410M770 -159l-820 410" />
+            <path d="M-50 -127l820 410M770 -127l-820 410" />
+            <path d="M-50 -95l820 410M770 -95l-820 410" />
+            <path d="M-50 -63l820 410M770 -63l-820 410" />
+            <path d="M-50 -31l820 410M770 -31l-820 410" />
+            <path d="M-50 1l820 410M770 1l-820 410" />
+            <path d="M-50 33l820 410M770 33l-820 410" />
+            <path d="M-50 65l820 410M770 65l-820 410" />
+            <path d="M-50 97l820 410M770 97l-820 410" />
+            <path d="M-50 129l820 410M770 129l-820 410" />
+            <path d="M-50 161l820 410M770 161l-820 410" />
+            <path d="M-50 193l820 410M770 193l-820 410" />
+            <path d="M-50 225l820 410M770 225l-820 410" />
+            <path d="M-50 257l820 410M770 257l-820 410" />
+            <path d="M-50 289l820 410M770 289l-820 410" />
+            <path d="M-50 321l820 410M770 321l-820 410" />
+            <path d="M-50 353l820 410M770 353l-820 410" />
+            <path d="M-50 385l820 410M770 385l-820 410" />
+          </g>
+          <g transform="translate(145 326)" stroke="#71cdfa" stroke-linejoin="round">
+            <path d="M0 0l215 -107.5 215 107.5 -215 107.5z" fill="url(#tile)" />
+            <path d="M0 0l215 107.5v9l-215 -107.5z" fill="url(#window)" />
+            <path d="M215 107.5l215 -107.5v9l-215 107.5z" fill="#0A508F" />
+          </g>
+          <g transform="translate(145 284)" stroke="#71cdfa" stroke-linejoin="round">
+            <path d="M0 0l215 -107.5 215 107.5 -215 107.5z" fill="url(#tile)" />
+            <path d="M0 0l215 107.5v9l-215 -107.5z" fill="url(#window)" />
+            <path d="M215 107.5l215 -107.5v9l-215 107.5z" fill="#0A508F" />
+          </g>
+          <g transform="translate(145 242)" stroke="#71cdfa" stroke-linejoin="round">
+            <path d="M0 0l215 -107.5 215 107.5 -215 107.5z" fill="url(#tile)" />
+            <path d="M0 0l215 107.5v9l-215 -107.5z" fill="url(#window)" />
+            <path d="M215 107.5l215 -107.5v9l-215 107.5z" fill="#0A508F" />
+          </g>
+          <g stroke="#82dcff" stroke-width="1" fill="none" opacity=".85">
+            <path d="M173 228l215 107.5M173 256l215-107.5" />
+            <path d="M200 214.5l215 107.5M200 269.5l215-107.5" />
+            <path d="M227 201l215 107.5M227 283l215-107.5" />
+            <path d="M254 187.5l215 107.5M254 296.5l215-107.5" />
+            <path d="M281 174l215 107.5M281 310l215-107.5" />
+            <path d="M308 160.5l215 107.5M308 323.5l215-107.5" />
+            <path d="M335 147l215 107.5M335 337l215-107.5" />
+          </g>
+          <g transform="translate(215 192)" stroke="#9be6ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#b2f9ff" />
+            <path d="M0 0l26 13v35l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v35l-27 13.5z" fill="url(#window)" />
+          </g>
+          <g transform="translate(253 153)" stroke="#9be6ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#b2f9ff" />
+            <path d="M0 0l26 13v55l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v55l-27 13.5z" fill="url(#window)" />
+          </g>
+          <g transform="translate(291 141)" stroke="#9be6ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#b2f9ff" />
+            <path d="M0 0l26 13v48l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v48l-27 13.5z" fill="url(#window)" />
+          </g>
+          <g transform="translate(329 84)" stroke="#9be6ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#b2f9ff" />
+            <path d="M0 0l26 13v86l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v86l-27 13.5z" fill="url(#window)" />
+          </g>
+          <g transform="translate(367 36)" stroke="#9be6ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#b2f9ff" />
+            <path d="M0 0l26 13v115l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v115l-27 13.5z" fill="url(#window)" />
+          </g>
+          <g transform="translate(405 -17)" stroke="#9be6ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#b2f9ff" />
+            <path d="M0 0l26 13v149l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v149l-27 13.5z" fill="url(#window)" />
+          </g>
+          <g transform="translate(300 242)" stroke="#b2f9ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#efffff" />
+            <path d="M0 0l26 13v26l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v26l-27 13.5z" fill="#1883ca" />
+          </g>
+          <g transform="translate(338 211)" stroke="#b2f9ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#efffff" />
+            <path d="M0 0l26 13v38l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v38l-27 13.5z" fill="#1883ca" />
+          </g>
+          <g transform="translate(376 165)" stroke="#b2f9ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#efffff" />
+            <path d="M0 0l26 13v65l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v65l-27 13.5z" fill="#1883ca" />
+          </g>
+          <g transform="translate(414 149)" stroke="#b2f9ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#efffff" />
+            <path d="M0 0l26 13v62l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v62l-27 13.5z" fill="#1883ca" />
+          </g>
+          <g transform="translate(452 99)" stroke="#b2f9ff" stroke-linejoin="round">
+            <path d="M0 0l27 -13.5 26 13 -27 13.5z" fill="#efffff" />
+            <path d="M0 0l26 13v93l-26 -13z" fill="url(#ice)" />
+            <path d="M26 13l27 -13.5v93l-27 13.5z" fill="#1883ca" />
+          </g>
+          <g fill="none" stroke="#b8ffff" stroke-width="2">
+            <path d="M103 295l132-95 72 10 101-115 77-21 85-67" />
+            <circle cx="103" cy="295" r="5" fill="#248aea" />
+            <circle cx="235" cy="200" r="5" fill="#248aea" />
+            <circle cx="307" cy="210" r="5" fill="#248aea" />
+            <circle cx="408" cy="95" r="5" fill="#248aea" />
+            <circle cx="485" cy="74" r="5" fill="#248aea" />
+            <circle cx="570" cy="7" r="5" fill="#248aea" />
+          </g>
+          <g transform="translate(73 184)" stroke="#93e3ff" stroke-linejoin="round">
+            <path d="M0 0l30 -15 30 15 -30 15z" fill="url(#ice)" />
+            <path d="M0 0l30 15v26l-30 -15z" fill="#1787dd" />
+            <path d="M30 15l30 -15v26l-30 15z" fill="#07559f" />
+          </g>
+          <path d="M103 184v-86" stroke="#7ce1ff" stroke-dasharray="3 4" />
+          <circle cx="103" cy="98" r="3" fill="#93e3ff" />
+          <g transform="translate(535 371)" stroke="#93e3ff" stroke-linejoin="round">
+            <path d="M0 0l30 -15 30 15 -30 15z" fill="url(#ice)" />
+            <path d="M0 0l30 15v26l-30 -15z" fill="#1787dd" />
+            <path d="M30 15l30 -15v26l-30 15z" fill="#07559f" />
+          </g>
+          <path d="M565 371v-86" stroke="#7ce1ff" stroke-dasharray="3 4" />
+          <circle cx="565" cy="285" r="3" fill="#93e3ff" />
+          <g transform="translate(86 375)" stroke="#93e3ff" stroke-linejoin="round">
+            <path d="M0 0l30 -15 30 15 -30 15z" fill="url(#ice)" />
+            <path d="M0 0l30 15v26l-30 -15z" fill="#1787dd" />
+            <path d="M30 15l30 -15v26l-30 15z" fill="#07559f" />
+          </g>
+          <path d="M116 375v-86" stroke="#7ce1ff" stroke-dasharray="3 4" />
+          <circle cx="116" cy="289" r="3" fill="#93e3ff" />
+          <g transform="translate(597 173)" stroke="#93e3ff" stroke-linejoin="round">
+            <path d="M0 0l30 -15 30 15 -30 15z" fill="url(#ice)" />
+            <path d="M0 0l30 15v26l-30 -15z" fill="#1787dd" />
+            <path d="M30 15l30 -15v26l-30 15z" fill="#07559f" />
+          </g>
+          <path d="M627 173v-86" stroke="#7ce1ff" stroke-dasharray="3 4" />
+          <circle cx="627" cy="87" r="3" fill="#93e3ff" />
+        </svg>
+        <div class="brand">
+          <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+            <path fill="#51bcff" d="M20 2 38 12 20 22 2 12Z" />
+            <path fill="#1085ed" d="m2 16 18 10 18-10v6L20 32 2 22Z" />
+            <path fill="#edf8ff" d="M2 26 20 36 38 26v4L20 40 2 30Z" />
+          </svg>
+          <strong>云核 ERP</strong>
+          <span>业财一体化平台</span>
+        </div>
+        <div class="slogan">
+          <small>HORIZON / ENTERPRISE RESOURCE PLANNING</small>
+          <h2>让业务与财务同步运转</h2>
+          <p>连接采购、库存与总账，实时掌握集团经营全貌。</p>
+        </div>
+      </section>
+      <section class="gate">
+        <form id="login">
+          <h1>欢迎登录</h1>
+          <div class="switch">
+            <button type="button" data-mode="passwordMode">账号密码</button>
+            <button type="button" data-mode="altMode">企业 SSO</button>
+          </div>
+          <label>
+            集团账套
+            <span class="input">
+              <i data-icon="building"></i>
+              <select name="org">
+                <option>华东制造集团</option>
+                <option>华南商贸集团</option>
+              </select>
+            </span>
+          </label>
+          <fieldset id="passwordMode" data-submit="登录系统">
+            <label>
+              企业账号
+              <span class="input">
+                <i data-icon="user"></i>
+                <input required name="account" value="lin.zhiyuan" autocomplete="username" maxlength="48" />
+              </span>
+            </label>
+            <label>
+              密码
+              <span class="input">
+                <i data-icon="lock"></i>
+                <input
+                  required
+                  name="password"
+                  value="Demo2026"
+                  type="password"
+                  minlength="6"
+                  autocomplete="current-password"
+                />
+                <button type="button" id="reveal" title="显示密码" data-icon="eye"></button>
+              </span>
+            </label>
+          </fieldset>
+          <fieldset id="altMode" data-submit="SSO 授权登录" hidden>
+            <label>
+              已授权的企业身份
+              <span class="input">
+                <i data-icon="people"></i>
+                <select name="team">
+                  <option>林致远 · 财务总监</option>
+                  <option>陈晓琳 · 总账会计</option>
+                </select>
+              </span>
+            </label>
+            <small>使用本地模拟的单点登录授权</small>
+          </fieldset>
+          <div role="alert" id="loginError"></div>
+          <button id="submit" class="primary"></button>
+          <footer>演示环境 · 已预填演示凭据</footer>
+        </form>
+      </section>
+    </main>
+    <div id="toast" role="status" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>

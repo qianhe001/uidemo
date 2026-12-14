@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>履约总览 · 苍穹 供应链与业财中台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="workspace">
+    <nav id="rail" aria-label="业务域"></nav>
+    <header>
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+          <path fill="#41cbb2" d="M2 21 18 4q2-2 4 0l5 5-18 19z" />
+          <path fill="currentColor" d="m11 30 18-19 8 9-16 16q-2 2-4 0zm9-2 8-8-2-2-8 8z" fill-rule="evenodd" />
+        </svg>
+        <strong>苍穹</strong>
+        <span>供应链与业财中台</span>
+      </div>
+      <div id="account"></div>
+    </header>
+    <aside></aside>
+    <section id="stage">
+      <div class="tabs">
+        <div id="tabs"></div>
+        <div id="tools"></div>
+      </div>
+      <main id="main"></main>
+    </section>
+    <div id="pop" hidden></div>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>

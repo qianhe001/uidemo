@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>生产监控台 · 智造云 MES / ERP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="workspace">
+    <header>
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+          <path
+            fill="#F59E0B"
+            d="M20 1 37 11v18L20 39 3 29V11L20 1Zm0 6L8 14v12l9 5V20l-5-3 5-3 12 7v5l3-2V14Zm0 6 5-3 5 3-5 3zm2 11v7l4-2v-3z"
+            fill-rule="evenodd"
+          />
+        </svg>
+        <strong>智造云</strong>
+        <span>MES / ERP</span>
+      </div>
+      <nav id="domain"></nav>
+      <div id="account"></div>
+    </header>
+    <aside></aside>
+    <section id="stage">
+      <div class="tabs">
+        <div id="tabs"></div>
+        <div id="tools"></div>
+      </div>
+      <main id="main"></main>
+    </section>
+    <div id="pop" hidden></div>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>

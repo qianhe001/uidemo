@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>经营驾驶舱 · 云核 ERP 业财一体化平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="workspace">
+    <header>
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+          <path fill="#51bcff" d="M20 2 38 12 20 22 2 12Z" />
+          <path fill="#1085ed" d="m2 16 18 10 18-10v6L20 32 2 22Z" />
+          <path fill="#edf8ff" d="M2 26 20 36 38 26v4L20 40 2 30Z" />
+        </svg>
+        <strong>云核 ERP</strong>
+        <span>业财一体化平台</span>
+      </div>
+      <div class="global">
+        <i data-icon="search"></i>
+        <input type="search" id="global" placeholder="搜索菜单、订单或凭证" aria-label="全局搜索" />
+        <kbd>Ctrl K</kbd>
+      </div>
+      <div id="account"></div>
+    </header>
+    <aside></aside>
+    <section id="stage">
+      <div class="tabs">
+        <div id="tabs"></div>
+        <div id="tools"></div>
+      </div>
+      <main id="main"></main>
+    </section>
+    <div id="pop" hidden></div>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>
